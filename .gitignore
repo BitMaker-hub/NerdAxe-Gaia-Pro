@@ -1,0 +1,73 @@
+# For PCBs designed using KiCad: https://www.kicad.org/
+# Format documentation: https://kicad.org/help/file-formats/
+
+# Temporary files
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups
+*.kicad_prl
+*.sch-bak
+*~
+_autosave-*
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+fp-info-cache
+*.kicad_sch.lck
+*.kicad_pcb.lck
+
+# Netlist files (exported from Eeschema)
+*.net
+
+# Autorouter files (exported from Pcbnew)
+*.dsn
+*.ses
+
+# Exported BOM files
+*.xml
+*auto_saved_files*
+*bak
+~$bitaxeUltra BOM.xlsx
+
+*.zip
+
+# Manufacturing outputs are not published in this repository:
+# Gerbers, drill files, BOM, pick & place and assembly exports.
+Manufacturing Files/
+production/
+*.rar
+*.7z
+*.gbr
+*.gbl
+*.gtl
+*.gbs
+*.gts
+*.gbp
+*.gtp
+*.gbo
+*.gto
+*.gm1
+*.g1
+*.g2
+*.g3
+*.g4
+*.drl
+*.ipc
+*.xlsx
+*.xls
+*bom*.csv
+*BOM*.csv
+*-pos.csv
+*positions*.csv
+*designators*.csv
+*CPL*
+fabrication-toolkit-options.json
+
+# Never in this repository: manufacturing files and packages
+*.zip
+*.rar
+[Mm]anufacturing*/
+production/
